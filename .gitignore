@@ -1,0 +1,18 @@
+# Database / secrets
+config/database.php
+config/koneksi.php
+.env
+
+# Local password generator
+generate_password.php
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
